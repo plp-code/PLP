@@ -21,10 +21,10 @@ const PILLARS = [
     time: "9:15 AM",
   },
   {
-    label: "One-on-one",
+    label: "For Individuals",
     tag: "by inquiry",
     desc: "A small number of wardrobe projects each season, sourced and built for you.",
-    link: "/services",
+    link: "/individuals",
     time: "9:23 AM",
   },
   {
@@ -133,17 +133,27 @@ export default function Memo() {
                 >
                   <div className="space-y-2.5">
                     <h3 className="font-mono text-[14px] font-semibold uppercase tracking-[0.10em] text-plp-navy">
-                      What we do:
+                      Getting dressed for work shouldn&apos;t cost this much.
                     </h3>
 
-                    <p className="max-w-[64ch] font-prata text-[13px] leading-6 text-plp-maroon/80 md:text-[15px] md:leading-7">
-                      The Preloved Professional helps women build a better
-                      professional wardrobe secondhand, and connects them with
-                      women who have already been where they&apos;re going. We
-                      map the stores worth knowing, curate the pieces worth
-                      buying, and bring women together through clothing and
-                      conversation, no matter where they are in their careers.
-                    </p>
+                    <div className="max-w-[64ch] space-y-3.5 font-prata text-[13px] leading-6 text-plp-maroon/80 md:space-y-4 md:text-[15px] md:leading-7">
+                      <p>
+                        Especially when you&apos;re just starting out, the
+                        alternatives aren&apos;t great. Fast fashion
+                        doesn&apos;t last. Rental never becomes yours. Credit is
+                        debt.
+                      </p>
+                      <p>
+                        There&apos;s endless advice on what to wear to work, but
+                        almost none of it accounts for what you can actually
+                        spend. Almost none of it tells you to shop secondhand.
+                      </p>
+                      <p>
+                        Even when you know secondhand is the answer, you&apos;re
+                        still left figuring out where to go, what to look for,
+                        and what&apos;s actually worth buying.
+                      </p>
+                    </div>
                   </div>
 
                   <div
@@ -157,33 +167,20 @@ export default function Memo() {
                       <div className="space-y-6 md:space-y-8">
                         <div className="space-y-2.5">
                           <h3 className="font-mono text-[14px] font-semibold uppercase tracking-[0.10em] text-plp-navy">
-                            Getting dressed for work shouldn&apos;t cost this
-                            much.
+                            What we do.
                           </h3>
 
-                          <div className="max-w-[64ch] space-y-3.5 font-prata text-[13px] leading-6 text-plp-maroon/80 md:space-y-4 md:text-[15px] md:leading-7">
-                            <p>
-                              Especially when you&apos;re just starting out, the
-                              alternatives aren&apos;t great. Fast fashion
-                              doesn&apos;t last. Rental never becomes yours.
-                              Credit is debt.
-                            </p>
-                            <p>
-                              There&apos;s endless advice on what to wear to
-                              work, but almost none of it accounts for what you
-                              can actually spend. Almost none of it tells you to
-                              shop secondhand.
-                            </p>
-                            <p>
-                              Even when you know secondhand is the answer,
-                              you&apos;re still left figuring out where to go,
-                              what to look for, and what&apos;s actually worth
-                              buying.
-                            </p>
-                          </div>
+                          <p className="max-w-[64ch] font-prata text-[13px] leading-6 text-plp-maroon/80 md:text-[15px] md:leading-7">
+                            The Preloved Professional helps women build a better
+                            professional wardrobe secondhand, and connects them
+                            with women who have already been where they&apos;re
+                            going. We map the stores worth knowing, curate the
+                            pieces worth buying, and bring women together
+                            through clothing and conversation, no matter where
+                            they are in their careers.
+                          </p>
                         </div>
-
-                        <div className="space-y-2.5">
+                        {/* <div className="space-y-2.5">
                           <h3 className="font-mono text-[14px] font-semibold uppercase tracking-[0.10em] text-plp-navy">
                             There&apos;s more to secondhand.
                           </h3>
@@ -213,7 +210,7 @@ export default function Memo() {
                               passed on.
                             </p>
                           </div>
-                        </div>
+                        </div> */}
 
                         <div className="h-px w-full bg-plp-navy/10" />
 

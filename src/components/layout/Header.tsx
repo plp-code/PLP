@@ -4,12 +4,13 @@ import Link from "next/link";
 import {
   BriefcaseBusiness,
   Building2,
-  Compass,
   Globe,
   Loader2,
   LogOut,
+  Users,
   MapPin,
   X,
+  Heart,
   LogIn,
 } from "lucide-react";
 import { Label } from "@/components/ui/Typography";
@@ -26,16 +27,21 @@ export default function Header({ isMenuOpen, setIsMenuOpen }: HeaderProps) {
 
   const navItems = [
     { name: "Home", icon: <Globe size={17} />, to: "/" },
+    {
+      name: "The Heart",
+      icon: <Heart size={17} />,
+      to: "/heart",
+    },
     { name: "Maps", icon: <MapPin size={17} />, to: "/maps" },
     {
-      name: "In Person Experiences",
+      name: "In-person Experiences",
       icon: <BriefcaseBusiness size={17} />,
       to: "/in-person-experiences",
     },
     {
-      name: "Services",
-      icon: <Compass size={17} />,
-      to: "/services",
+      name: "For Individuals",
+      icon: <Users size={17} />,
+      to: "/individuals",
     },
     {
       name: "For Organizations",
