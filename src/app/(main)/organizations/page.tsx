@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import ComingSoon from "@/components/features/main/CompingSoon";
+// import { Display } from "@/components/ui/Typography";
 
 export const metadata: Metadata = {
-  title: "Organizations | The Preloved Professional",
+  title: "For Organizations | The Preloved Professional",
 };
 
 export default function OrganizationsPage() {
@@ -11,8 +12,9 @@ export default function OrganizationsPage() {
     <div className="bg-plp-parchment text-plp-maroon">
       <Container as="div" className="py-6 md:py-8" contentClassName="max-w-6xl">
         <ComingSoon
-          title="Coming soon."
-          description="We're putting together new ways to experience The Preloved Professional beyond the map. More details are on the way."
+          title="Coming Soon"
+          subtitle="For Organizations"
+          description={true}
         />
       </Container>
     </div>

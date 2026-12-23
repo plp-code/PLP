@@ -1,12 +1,11 @@
 import type { OneOnOneService } from "@/types";
-import { EmptyState } from "@/components/ui/EmptyState";
-import { ServiceCard } from "./ServiceCard";
-import { CalendarIcon } from "lucide-react";
+import ComingSoon from "@/components/features/main/CompingSoon";
 
-export function OneOnOneList({ services }: { services: OneOnOneService[] }) {
+export function OneOnOneList({}: { services: OneOnOneService[] }) {
   return (
     <section aria-labelledby="one-on-one">
-      {services.length === 0 ? (
+      <ComingSoon title="Coming Soon" description={false} />
+      {/* {services.length === 0 ? (
         <EmptyState
           align="center"
           icon={<CalendarIcon className="h-5 w-5" />}
@@ -19,7 +18,9 @@ export function OneOnOneList({ services }: { services: OneOnOneService[] }) {
             <ServiceCard key={service.id} service={service} />
           ))}
         </div>
-      )}
+      )} */}
+
+      {/* need to build a form to capture whatever data */}
     </section>
   );
 }
