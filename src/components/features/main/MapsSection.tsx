@@ -324,8 +324,8 @@ export default function MapsSection() {
         </div>
 
         <div className="mt-9 flex flex-col items-start justify-between gap-5 border-t border-plp-maroon/20 pt-6 md:mt-14 md:flex-row md:items-center md:gap-6 md:pt-8">
-          <p className="max-w-xl font-bodoni text-[18px] italic leading-snug text-plp-maroon/80 md:text-[24px]">
-            Bay Area now. Los Angeles next. After that, the waitlist decides.
+          <p className="max-w-2xl font-bodoni text-[18px] italic leading-snug text-plp-maroon/80 md:text-[24px]">
+            The Bay Area and Los Angeles maps are live. More to come...
           </p>
 
           <Link
