@@ -32,7 +32,7 @@ function RetroDialog({ children }: { children: React.ReactNode }) {
 export default function HeartPage() {
   return (
     <div className="flex min-h-screen flex-col bg-plp-parchment selection:bg-plp-lime selection:text-plp-maroon">
-      <header className="-mt-16 border-b-4 border-plp-lime bg-plp-navy pt-16">
+      <header className="-mt-16 bg-plp-navy pt-16">
         <Container
           as="div"
           className="py-10 md:py-14"
@@ -47,7 +47,7 @@ export default function HeartPage() {
       <div className="flex-1" style={NOTEBOOK_TEXTURE}>
         <Container
           as="div"
-          className="py-10 md:py-14"
+          className="pb-10 pt-6 md:pb-14 md:pt-10"
           contentClassName="max-w-6xl"
         >
           <article className="max-w-[80ch]">
